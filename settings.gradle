@@ -1,0 +1,12 @@
+
+
+pluginManagement {
+  repositories {
+    maven {
+      url = "https://artifacts.e.securiton.int/repository/maven"
+    }
+  }
+}
+
+
+include 'core', 'lwjgl3'
